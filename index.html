@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b50">
+  <meta name="description" content="THARBIYATHUL ULOOM MADRASA - Digital Management System">
+
+  <title>Madrasa Management System</title>
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #102b50, #176b58);
+      color: #fff;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 430px;
+      padding: 35px 25px;
+      text-align: center;
+      background: rgba(255,255,255,.12);
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: 25px;
+      box-shadow: 0 20px 60px #0003;
+    }
+
+    .logo {
+      width: 115px;
+      height: 115px;
+      object-fit: contain;
+      background: white;
+      padding: 8px;
+      border-radius: 22px;
+    }
+
+    h1 { font-size: 24px; line-height: 1.4; }
+
+    p { color: #e1eaf2; line-height: 1.7; }
+
+    .launch {
+      display: block;
+      margin-top: 28px;
+      padding: 16px;
+      border-radius: 12px;
+      background: #fff;
+      color: #102b50;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .footer {
+      margin-top: 28px;
+      font-size: 12px;
+      color: #d5e1e9;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card">
+    <img class="logo" src="assets/madrasa-logo.png"
+         alt="Madrasa Logo">
+
+    <h1>THARBIYATHUL ULOOM MADRASA</h1>
+
+    <p>VALILLAPUZHA</p>
+
+    <p>
+      Welcome to our Digital Madrasa Management System.
+      Access student information, attendance and
+      academic management through our online portal.
+    </p>
+
+    <a class="launch"
+       href="https://script.google.com/macros/s/AKfycbxQ8HeSdTpK4to2R0mtBQMJYnV5c7QH1Wwial1RPFx3dKKCtoacYmzDhEwM9CHzTjXdOA/exec">
+       Open Madrasa Management System →
+    </a>
+
+    <div class="footer">
+      Developed by ikl_ee_l.
+    </div>
+  </main>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./service-worker.js')
+          .catch(error => console.error('Service Worker:', error));
+      });
+    }
+  </script>
+</body>
+</html>
